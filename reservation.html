@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserve a Table | Lyka's Corner Cafe</title>
+</head>
+
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header>
+        <h1>Lyka's Corner Cafe</h1>
+
+        <!-- Links back to the first page -->
+        <nav>
+             <a href="../../partII.html">Home</a> |
+            <a href="../../reservation.html">Reserve a Table</a>
+        </nav>
+    </header>
+
+    <hr>
+
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <main>
+        <h2>Reserve a Table</h2>
+        <p>Fill out the form below. Fields marked with * are required.</p>
+        <form action="index.html" method="get">
+
+            <!-- label "for" must match the input "id" -->
+            <!-- required = the field cannot be empty -->
+            <p>
+                <label for="fullname">Full name *</label><br>
+                <input type="text" id="fullname" name="fullname"
+                       minlength="2" maxlength="50" required>
+            </p>
+
+         
+            <p>
+                <label for="email">Email *</label><br>
+                <input type="email" id="email" name="email" required>
+            </p>
+
+            <p>
+                <label for="phone">Phone number (11 digits) *</label><br>
+                <input type="tel" id="phone" name="phone"
+                       pattern="[0-9]{11}" title="Enter exactly 11 digits, numbers only"
+                       placeholder="09123456789" required>
+            </p>
+
+            <p>
+                <label for="date">Date *</label><br>
+                <input type="date" id="date" name="date" required>
+            </p>
+
+            <p>
+                <label for="time">Time *</label><br>
+             
+                <input type="time" id="time" name="time"
+                       min="07:00" max="20:00" required>
+            </p>
+
+    
+            <p>
+                <label for="guests">Number of guests (1-10) *</label><br>
+                <input type="number" id="guests" name="guests"
+                       min="1" max="10" value="2" required>
+            </p>
+
+            <!-- Dropdown list -->
+            <p>
+                <label for="seating">Seating *</label><br>
+                <select id="seating" name="seating" required>
+                   
+                    <option value="">-- Choose one --</option>
+                    <option value="indoor">Indoor</option>
+                    <option value="outdoor">Outdoor</option>
+                    <option value="window">Window seat</option>
+                </select>
+            </p>
+
+            <p>
+                Occasion *<br>
+                <input type="radio" id="casual" name="occasion" value="casual" required>
+                <label for="casual">Casual</label>
+
+                <input type="radio" id="birthday" name="occasion" value="birthday">
+                <label for="birthday">Birthday</label>
+
+                <input type="radio" id="meeting" name="occasion" value="meeting">
+                <label for="meeting">Meeting</label>
+            </p>
+
+            <!-- Textarea for longer text (optional, so no "required") -->
+            <p>
+                <label for="notes">Special requests (optional)</label><br>
+                <textarea id="notes" name="notes" rows="4" cols="40" maxlength="200"></textarea>
+            </p>
+
+            <!-- Checkbox: user must tick it before submitting -->
+            <p>
+                <input type="checkbox" id="agree" name="agree" required>
+                <label for="agree">I confirm that my details are correct. *</label>
+            </p>
+
+            <!-- Submit sends the form, Reset clears it -->
+            <button type="submit">Reserve</button>
+            <button type="reset">Clear</button>
+        </form>
+
+        <p><a href="../../partII.html">Back to Home</a></p>
+    </main>
+
+    <hr>
+</body>
+
+</html>
